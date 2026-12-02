@@ -88,7 +88,7 @@ Each meeting is also saved as a Markdown file in `~/Chrupio Notes/` (on by defau
 
 With automatic recording on (the default), Chrupio records every detected call, including the other participants' audio. Laws on recording calls differ by country and state, and some require everyone's consent. Tell people you're recording. You are responsible for how you use it.
 
-**Stop means stop.** When you press Stop, Chrupio doesn't start recording that call again by itself: not after a reload, a rejoin, sleep or reopening the app. For Meet it blocks that meeting code; for Teams, Slack and Zoom it blocks that platform. The block ends once every supported browser (and Zoom, for Zoom calls) has been closed for 10 minutes, or 12 hours after the last Stop. Pressing Start always records. The menu shows "Stop still active" until then.
+**Stop means stop.** When you press Stop, Chrupio doesn't start recording that call again by itself: not after a reload, a rejoin, sleep or reopening the app. For Meet it blocks that meeting code; for Teams, Slack and Zoom it blocks that platform. The block ends once every supported browser (and Zoom, for Zoom calls) has been quit for 10 minutes while Chrupio is open, or 12 hours after the last Stop. Closing windows may not quit a browser. Pressing Start always records. The menu shows "Stop still active" until then.
 
 ## Claude Code integration
 
